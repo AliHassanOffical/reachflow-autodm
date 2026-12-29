@@ -1,3 +1,6 @@
+# Large tutorial video (upload directly to YouTube; GitHub limit is 100 MB)
+docs/*.mp4
+
 # Secrets & local state — NEVER commit these!
 backend/.env
 backend/data.json
