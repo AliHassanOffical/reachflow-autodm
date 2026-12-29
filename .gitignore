@@ -1,0 +1,26 @@
+# Secrets & local state — NEVER commit these!
+backend/.env
+backend/data.json
+backend/tmp_uploads/
+*.env
+.env.*
+!backend/.env.example
+
+# Dependencies
+node_modules/
+backend/node_modules/
+mobile/node_modules/
+
+# Flutter build & generated files
+flutter_app/.dart_tool/
+flutter_app/.flutter-plugins
+flutter_app/.flutter-plugins-dependencies
+flutter_app/.packages
+flutter_app/build/
+flutter_app/android/.gradle/
+flutter_app/ios/Pods/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
